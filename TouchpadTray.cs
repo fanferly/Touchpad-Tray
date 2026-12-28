@@ -2,7 +2,7 @@
 // One program, two uses, decided by the file name:
 //   TouchpadTray.exe        portable, just run it
 //   TouchpadTray-Setup.exe  same file, "setup" in the name opens the installer (add /silent for no window)
-// License: MIT, see LICENSE. Source: https://github.com/fanferly/lumiera-touchpad-tray
+// License: MIT, see LICENSE. Source: https://github.com/fanferly/Touchpad-Tray
 using System;
 using System.Diagnostics;
 using System.Drawing;
@@ -362,7 +362,7 @@ static class Setup
 
     public static void About()
     {
-        MessageBox.Show(Name + " " + Version + "\nby Lumiera\n\nOpen source, MIT License\ngithub.com/fanferly/lumiera-touchpad-tray", "About " + Name);
+        MessageBox.Show(Name + " " + Version + "\nby Lumiera\n\nOpen source, MIT License\ngithub.com/fanferly/Touchpad-Tray", "About " + Name);
     }
 
     static string Shortcut { get { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), Name + ".lnk"); } }
